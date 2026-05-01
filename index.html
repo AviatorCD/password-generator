@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔐 Password Generator</h1>
+        
+        <div class="result-container">
+            <input type="text" id="result" readonly placeholder="Your password">
+            <button id="copy-btn" title="Copy to clipboard">📋</button>
+        </div>
+
+        <div class="settings">
+            <div class="setting">
+                <label>Password Length: <span id="length-value">16</span></label>
+                <input type="range" id="length" min="6" max="64" value="16">
+            </div>
+
+            <div class="setting checkbox">
+                <label>
+                    <input type="checkbox" id="uppercase" checked>
+                    Uppercase (A-Z)
+                </label>
+            </div>
+
+            <div class="setting checkbox">
+                <label>
+                    <input type="checkbox" id="lowercase" checked>
+                    Lowercase (a-z)
+                </label>
+            </div>
+
+            <div class="setting checkbox">
+                <label>
+                    <input type="checkbox" id="numbers" checked>
+                    Numbers (0-9)
+                </label>
+            </div>
+
+            <div class="setting checkbox">
+                <label>
+                    <input type="checkbox" id="symbols" checked>
+                    Symbols (!@#$%^&*)
+                </label>
+            </div>
+        </div>
+
+        <button id="generate-btn">Generate Password</button>
+        
+        <p class="strength" id="strength-text"></p>
+    </div>
+
+    <!-- AdSense placeholder - replace with your ad code -->
+    <div class="ad-container">
+        <ins class="adsbygoogle"
+             data-ad-client="YOUR_AD_CLIENT"
+             data-ad-slot="YOUR_AD_SLOT"
+             data-ad-format="auto"
+             data-full-width-responsive="true"></ins>
+        <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+        <script>
+            (adsbygoogle = window.adsbygoogle || []).push({});
+        </script>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
